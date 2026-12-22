@@ -12,3 +12,7 @@
 
 - [**xVisualizer**](https://github.com/xTerionsilker/xVisualizer-Rust) — рисует спектр системного звука Linux в реальном времени. `▁▃▆█▅▂`
 - [**xClock**](https://github.com/xTerionsilker/xClock-Rust) — показывает время крупными блочными цифрами. Палитру можно менять прямо с клавиатуры.
+
+### `$ ls ~/hyprland`
+
+[**xHyprland-wpp**](https://github.com/xTerionsilker/xHyprland-wpp) — мой плагин на C++ для смены обоев в Hyprland. В галерее на Qt 6 можно выбрать обои стрелками и применить их клавишей `Enter`. Поддерживает `swww` и `hyprpaper`.
