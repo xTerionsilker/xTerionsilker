@@ -1,18 +1,15 @@
-[![xTerionsilker — Project Capricorn, голосовой компаньон для Windows 11](./banner.svg)](https://github.com/xTerionsilker/project-capricorn)
+![xTerionsilker — Обкуренный наркоман с рукастыми агентами.](./banner.svg)
 
-## [Project Capricorn](https://github.com/xTerionsilker/project-capricorn)
+## [Project Capricorn](https://github.com/xTerionsilker/project-capricorn)　`C#`　`Windows 11`
 
-Пишу на C# **Капри** — компаньона, который живёт на рабочем столе Windows 11. Капри можно попросить переключить трек, запустить программу или включить режим фокусировки. Голос она распознаёт локально, а для тихих команд у неё есть терминал.
+Капри живёт на рабочем столе. Попроси её переключить трек, открыть программу или включить режим фокусировки. Голос она распознаёт локально. Когда нужна тишина, пиши в терминал.
 
-[Сайт проекта](https://xterionsilker.github.io/ProjectCapricorn.github.io/) · [Исходный код](https://github.com/xTerionsilker/project-capricorn) · [Релизы](https://github.com/xTerionsilker/project-capricorn/releases)
+[Сайт ↗](https://xterionsilker.github.io/ProjectCapricorn.github.io/)　[Код ↗](https://github.com/xTerionsilker/project-capricorn)　[Релизы ↗](https://github.com/xTerionsilker/project-capricorn/releases)
 
-### `$ ls ~/rust`
+---
 
-В терминале люблю рисовать символами. Из этого получились две утилиты на Rust.
-
-- [**xVisualizer**](https://github.com/xTerionsilker/xVisualizer-Rust) — рисует спектр системного звука Linux в реальном времени. `▁▃▆█▅▂`
-- [**xClock**](https://github.com/xTerionsilker/xClock-Rust) — показывает время крупными блочными цифрами. Палитру можно менять прямо с клавиатуры.
-
-### `$ ls ~/hyprland`
-
-[**xHyprland-wpp**](https://github.com/xTerionsilker/xHyprland-wpp) — мой плагин на C++ для смены обоев в Hyprland. В галерее на Qt 6 можно выбрать обои стрелками и применить их клавишей `Enter`. Поддерживает `swww` и `hyprpaper`.
+| Linux | Что делает | Язык |
+| :--- | :--- | :--- |
+| [**xVisualizer**](https://github.com/xTerionsilker/xVisualizer-Rust) | Рисует спектр системного звука в терминале в реальном времени. | `Rust` |
+| [**xClock**](https://github.com/xTerionsilker/xClock-Rust) | Показывает время блочными цифрами. Палитра меняется с клавиатуры. | `Rust` |
+| [**xHyprland-wpp**](https://github.com/xTerionsilker/xHyprland-wpp) | Меняет обои в Hyprland через галерею на Qt 6. Поддерживает `swww` и `hyprpaper`. | `C++` |
