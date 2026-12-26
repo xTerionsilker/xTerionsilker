@@ -8,8 +8,7 @@
 
 ---
 
-| Linux | Что делает | Язык |
+| Проект | Что делает | Язык |
 | :--- | :--- | :--- |
-| [**xVisualizer**](https://github.com/xTerionsilker/xVisualizer-Rust) | Рисует спектр системного звука в терминале в реальном времени. | `Rust` |
-| [**xClock**](https://github.com/xTerionsilker/xClock-Rust) | Показывает время блочными цифрами. Палитра меняется с клавиатуры. | `Rust` |
 | [**xHyprland-wpp**](https://github.com/xTerionsilker/xHyprland-wpp) | Меняет обои в Hyprland через галерею на Qt 6. Поддерживает `swww` и `hyprpaper`. | `C++` |
+| [**design-skills**](https://github.com/xTerionsilker/design-skills) | Помогает ИИ-агентам воспроизводить стиль сайтов с помощью дизайн-токенов и интерактивных примеров. | `HTML` |
